@@ -1,0 +1,39 @@
+# Local builds and IDE state
+.gradle/
+.kotlin/
+**/build/
+.idea/
+*.iml
+local.properties
+.DS_Store
+Thumbs.db
+
+# Signing material and credentials
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.der
+*.passwords.txt
+keystore.properties
+signing.properties
+.env
+.env.*
+!.env.example
+
+# Device captures, local runtimes and generated artifacts
+native-local/lib/**
+*.apk
+*.aab
+*.apks
+*.idsig
+*.so
+*.log
+*.hprof
+captures/
+diagnostics/
+research/
+check/
+test-signing.p12

@@ -1,0 +1,24 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="local.tabletshare" android:versionCode="23" android:versionName="1.0.0">
+<uses-permission android:name="android.permission.INTERNET"/><uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+<queries>
+<intent><action android:name="android.intent.action.PICK"/><data android:mimeType="image/*"/></intent>
+<intent><action android:name="android.intent.action.PICK"/><data android:mimeType="video/*"/></intent>
+</queries>
+<uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+<uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+<uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/><uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+<uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/><uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE"/>
+<uses-feature android:name="android.hardware.bluetooth_le" android:required="false"/><uses-feature android:name="android.hardware.wifi.direct" android:required="false"/>
+<application android:label="@string/app_name" android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher" android:theme="@style/InterconnectivityTheme" android:allowBackup="false" android:usesCleartextTraffic="false" android:requestLegacyExternalStorage="false">
+<meta-data android:name="EasyGoClient" android:value="true"/>
+<activity android:name=".MainActivity" android:exported="true"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity>
+<activity android:name=".TransferActivity" android:exported="false" android:resizeableActivity="true" android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout"/>
+<activity android:name=".MirrorActivity" android:exported="false" android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout"/>
+<activity android:name=".AboutActivity" android:exported="false"/>
+<activity android:name=".AddPhoneAppActivity" android:exported="false" android:resizeableActivity="true" android:windowSoftInputMode="adjustResize"/>
+<activity android:name=".DesktopActivity" android:exported="false" android:launchMode="singleTask" android:taskAffinity="${applicationId}.desktop" android:resizeableActivity="true" android:configChanges="orientation|screenSize|keyboardHidden"/>
+<activity android:name=".PhoneAppActivity" android:exported="false" android:taskAffinity="${applicationId}.phoneapp" android:resizeableActivity="true" android:documentLaunchMode="always" android:configChanges="orientation|screenSize|keyboardHidden"/>
+<service android:name=".DesktopConnectionService" android:exported="false" android:stopWithTask="false"/>
+<activity android:name=".PhoneAppShortcutActivity" android:exported="true" android:excludeFromRecents="true"/>
+</application></manifest>

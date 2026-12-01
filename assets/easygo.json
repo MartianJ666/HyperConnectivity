@@ -1,0 +1,21 @@
+{
+  "easyGoVersion": "1.0",
+  "client": "com.quastars.xmconnect",
+  "logicEntities": [{
+    "head": {"function": "magicwindow", "required": "true"},
+    "body": {
+      "mode": "1",
+      "activityPairs": [
+        {"from": "local.tabletshare.MainActivity", "to": "local.tabletshare.TransferActivity"},
+        {"from": "local.tabletshare.MainActivity", "to": "local.tabletshare.MirrorActivity"},
+        {"from": "local.tabletshare.MainActivity", "to": "local.tabletshare.AboutActivity"},
+        {"from": "local.tabletshare.MainActivity", "to": "local.tabletshare.AddPhoneAppActivity"}
+      ],
+      "Activities": [
+        {"name": "local.tabletshare.DesktopActivity", "defaultFullScreen": "true"},
+        {"name": "local.tabletshare.PhoneAppActivity", "defaultFullScreen": "true"}
+      ],
+      "UX": {"isDraggable": "true", "supportDraggingToFullScreen": "PAD|FOLD"}
+    }
+  }]
+}
