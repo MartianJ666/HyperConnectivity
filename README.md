@@ -2,7 +2,7 @@
 
 <img src="docs/assets/app-icon.png" width="112" alt="互联服务图标" />
 
-# 互联服务 · Interconnectivity
+# 互联服务  HyperConnectivity
 
 在平板上收发文件，打开手机桌面和应用。
 
@@ -11,7 +11,7 @@
 ![Kotlin](https://img.shields.io/badge/Kotlin-原生界面-7F52FF?style=flat-square)
 ![许可证](https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square)
 
-[功能](#功能) · [开始使用](#开始使用) · [构建](#构建) · [常见问题](#常见问题) · [反馈问题](https://github.com/MartianJ666/InterConnectivityByXiaomi/issues)
+[功能](#功能) · [开始使用](#开始使用) · [构建](#构建) · [常见问题](#常见问题) · [反馈问题](https://github.com/MartianJ666/HyperConnectivity/issues)
 
 </div>
 
@@ -19,7 +19,7 @@
 
 互联服务是一款面向平板的小米设备互联兼容工具。通过小米互传发送和接收文件，登录小米账号后，可在平板上查看、操控手机，或将支持的手机应用打开为独立悬浮窗。
 
-由 Quastars 独立开发，非小米官方应用。实际可用性取决于手机系统、小米互联组件版本、应用适配情况及网络环境。
+独立开发，非小米官方应用。实际可用性取决于手机系统、小米互联组件版本、应用适配情况及网络环境。
 
 ## 功能
 
@@ -83,8 +83,8 @@
 Android Studio 可直接打开仓库根目录。首次同步需要访问 Google Maven、Maven Central 和 Gradle 分发服务。
 
 ```bash
-git clone https://github.com/MartianJ666/InterConnectivityByXiaomi.git
-cd InterConnectivityByXiaomi
+git clone https://github.com/MartianJ666/HyperConnectivity.git
+cd HyperConnectivity
 ```
 
 通过 Android Studio 配置 SDK，或在本地 `local.properties` 中填写 `sdk.dir`。该文件不提交到 Git。
@@ -184,7 +184,7 @@ docs/              验证记录、第三方说明及 README 资源
 
 账号凭据通过 Android Keystore 加密后保存在本机，退出账号会清除本机登录信息。仓库不包含账号凭据、设备证书、生产签名密钥或真实设备日志。
 
-提交 [Issue](https://github.com/MartianJ666/InterConnectivityByXiaomi/issues) 时，请附上平板与手机型号、系统及应用版本、复现步骤和错误提示。不要上传登录二维码、Cookie、Token、证书私钥或包含个人内容的完整日志。
+提交 [Issue](https://github.com/MartianJ666/HyperConnectivity/issues) 时，请附上平板与手机型号、系统及应用版本、复现步骤和错误提示。不要上传登录二维码、Cookie、Token、证书私钥或包含个人内容的完整日志。
 
 ## 致谢与许可
 
