@@ -7,7 +7,7 @@ android {
         applicationId = "com.quastars.xmconnect"
         minSdk = 31
         targetSdk = 32
-        versionCode = 23
+        versionCode = 24
         versionName = "1.0.0"
     }
     sourceSets.getByName("main") {

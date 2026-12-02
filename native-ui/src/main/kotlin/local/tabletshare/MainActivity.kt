@@ -164,7 +164,7 @@ class MainActivity : ComponentActivity() {
                     Spacer(Modifier.height(8.dp)); Note("此设备")
                     ActionRow("互传设备资料", profile?.name.orEmpty()) { editProfile = true }
                     Note("应用")
-                    ActionRow("关于互联服务", "Interconnectivity") { startActivity(Intent(this@MainActivity, AboutActivity::class.java)) }
+                    ActionRow("关于互联服务", "HyperConnectivity") { startActivity(Intent(this@MainActivity, AboutActivity::class.java)) }
                     ActionRow("连接帮助", "网络与权限") { startActivity(Intent(this@MainActivity, AboutActivity::class.java).putExtra("help", true)) }
                 }
             } }
